@@ -1,0 +1,23 @@
+# news-agent source list. Set NEWS_AGENT_SOURCES_FILE to point at a copy of this.
+# Each entry must specify:
+#   name      - human-readable label that appears in the digest
+#   kind      - one of: hacker_news | rss
+#   url       - the source URL (operator-controlled, validated against an SSRF allow-list)
+#   max_items - optional, default 30, capped at 100
+sources:
+  - name: Hacker News (top)
+    kind: hacker_news
+    url: https://news.ycombinator.com
+    max_items: 30
+  - name: TechCrunch
+    kind: rss
+    url: https://techcrunch.com/feed/
+    max_items: 20
+  - name: The Verge
+    kind: rss
+    url: https://www.theverge.com/rss/index.xml
+    max_items: 20
+  - name: Ars Technica
+    kind: rss
+    url: https://feeds.arstechnica.com/arstechnica/index
+    max_items: 20
